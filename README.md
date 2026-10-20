@@ -35,7 +35,7 @@
  <div align="center">
   <samp>
     <b>𝓐𝓫𝓸𝓾𝓽 𝓜𝓮</b><br><br>
-    I’m <b>Syanda</b>, an active <b>6th-semester Data Science student at Universitas Negeri Surabaya</b> with interests and hands-on
+    I’m <b>Syanda</b>, an active <b>7th-semester Data Science student at Universitas Negeri Surabaya</b> with interests and hands-on
     experience in <b>data analysis, machine learning, text processing, digital image processing, and data mining</b>.
     My experience has been developed through various <b>academic projects, case studies, and self-directed learning</b>.
   </samp>
