@@ -69,7 +69,7 @@
 <picture><img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-C49A6C?style=flat&logo=scikitlearn&logoColor=white"></picture>
 <picture><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-CE8275?style=flat&logo=pytorch&logoColor=white"></picture>
 <picture><img alt="PyTorch Geometric" src="https://img.shields.io/badge/PyTorch%20Geometric-B78DAF?style=flat&logo=pyg&logoColor=white"></picture>
-<picture><img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-D5A373?style=flat&logo=tensorflow&logoColor=white"></pi
+<picture><img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-D5A373?style=flat&logo=tensorflow&logoColor=white"></picture>
 <picture><img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-789B87?style=flat&logo=python&logoColor=white"></picture>
 <picture><img alt="MLflow" src="https://img.shields.io/badge/MLflow-839FBE?style=flat&logo=mlflow&logoColor=white"></picture>
 <picture><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-C7AD68?style=flat&logo=huggingface&logoColor=white"></picture>
