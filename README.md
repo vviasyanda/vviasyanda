@@ -47,11 +47,6 @@
   <samp><b>🛠 Tools & Technologies</b></samp>
   <br><br>
 
-
-## Tech Stack
-
-#### Programming Languages & Databases
-
 <picture><img alt="Python" src="https://img.shields.io/badge/Python-7895B2?style=flat&logo=python&logoColor=white"></picture>
 <picture><img alt="R" src="https://img.shields.io/badge/R-8498C7?style=flat&logo=r&logoColor=white"></picture>
 <picture><img alt="SQL" src="https://img.shields.io/badge/SQL-649DAD?style=flat&logo=databricks&logoColor=white"></picture>
