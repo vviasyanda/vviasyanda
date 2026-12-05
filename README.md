@@ -122,3 +122,9 @@
     ConcertBuddy (Figma Prototype)
   </a>
 </div>
+
+<div align="center">
+  <samp>
+    Thanks for visiting ♡
+  </samp>
+</div>
