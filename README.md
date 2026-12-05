@@ -38,7 +38,7 @@
   <samp>
     <b>𝓐𝓫𝓸𝓾𝓽 𝓜𝓮</b>
     <br><br>
-    I'm <b>Syanda</b>, a seventh-semester <b>Data Science undergraduate at Universitas Negeri Surabaya (UNESA)</b>, with a strong interest in exploring how data and technology can solve real-world problems.
+    I'm <b>Syanda</b>, a seventh-semester <b>Data Science undergraduate at Universitas Negeri Surabaya (UNESA)</b>, with a interest in exploring how data and technology can solve real-world problems.
     <br><br>
     My hands-on experience includes <b>data analysis, machine learning, natural language processing, computer vision, big data analytics, and interactive dashboard development</b>, gained through academic projects, internships, and independent learning.
     <br><br>
