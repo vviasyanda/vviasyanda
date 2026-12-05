@@ -123,6 +123,11 @@
   </a>
 </div>
 
+
+<br>
+
+</details>
+
 <div align="center">
   <samp>
     Thanks for visiting ♡
